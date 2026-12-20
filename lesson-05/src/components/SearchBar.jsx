@@ -1,6 +1,6 @@
 import "./SearchBar.css";
 
-function SearchBar() {
+function SearchBar({ query, onQueryChange, genre, onGenreChange }) {
   return (
     <div className="search-bar">
       <label className="search-bar__field search-bar__field--grow">
@@ -9,12 +9,16 @@ function SearchBar() {
           className="search-bar__input"
           type="search"
           placeholder="שם הסרט..."
+          value={query}
+            onChange={e => onQueryChange(e.target.value)}
         />
       </label>
 
       <label className="search-bar__field">
         <span className="search-bar__label">ז׳אנר</span>
-        <select className="search-bar__input">
+        <select className="search-bar__input"
+         value={genre}
+          onChange={e => onGenreChange(e.target.value)}>
           <option value="all">כל הז׳אנרים</option>
           <option value="Action">Action</option>
           <option value="Animation">Animation</option>
