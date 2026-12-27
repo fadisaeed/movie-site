@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router";
 import { actors } from "../data/actors.js";
 import "./MoviePage.css";
+import MovieNav from "../components/MovieNav.jsx";
 
 function MoviePage({ movies }) {
   const { id } = useParams();
@@ -25,6 +26,7 @@ function MoviePage({ movies }) {
       <img className="movie-page__poster" src={movie.poster} alt={movie.title} />
 
       <div className="movie-page__info">
+        <MovieNav movies={movies} currentId={movie.id} />
         <h1 className="movie-page__title">{movie.title}</h1>
         <p className="movie-page__meta">
           {movie.year} · {movie.duration} דק׳ · {movie.genre}
