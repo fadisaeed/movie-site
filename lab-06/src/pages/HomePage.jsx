@@ -2,7 +2,6 @@ import { useState } from "react";
 import MovieList from "../components/MovieList.jsx";
 import SearchBar from "../components/SearchBar.jsx";
 import AddMovieForm from "../components/AddMovieForm.jsx";
-import RandomMovieButton from "../components/RandomMovieButton.jsx";
 
 function HomePage({ movies, onAdd }) {
   const [onlyAvailable, setOnlyAvailable] = useState(false);
@@ -55,7 +54,6 @@ function HomePage({ movies, onAdd }) {
       <section className="page__intro">
         <h1>הקטלוג</h1>
         <p>סרטים שכדאי לראות — הישנים הטובים והחדשים.</p>
-        <RandomMovieButton movies={movies} />
       </section>
 
       <MovieList title="הכי מדורגים" movies={topRated} />

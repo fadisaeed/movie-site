@@ -29,7 +29,7 @@ function MovieCard({ id, title, year, duration, genre, rating, poster, available
         </p>
         {cast && <p className="movie-card__cast">משחקים: {cast}</p>}
         <div className="movie-card__footer">
-          <Link className="movie-card__genre" to={`/genres/${genre}`}>{genre}</Link>
+          <span className="movie-card__genre">{genre}</span>
           <span className="movie-card__rating">★ {rating}</span>
         </div>
       </div>
